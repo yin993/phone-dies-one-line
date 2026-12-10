@@ -7,7 +7,7 @@ with an atomic write (temp file + os.replace) and mode 0644.
 """
 import os
 
-JOKE = "My phone hit 1% and I typed 'I love you, tell Mom' before it died, which was dramatic, because I was only ordering tacos."
+JOKE = "My phone hit 1% and I typed 'I love you, tell Mom' as my last text, then it died and I remembered I was only ordering tacos."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
